@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BistroFlow - Kitchen Display System (KDS) &amp; Line Operations</title>
+</head>
+<body>
+
+    <header>
+        <img src="images/restaurant-logo.png" alt="BistroFlow restaurant software brand logo" width="100" height="100">
+        <h1>BistroFlow - Kitchen Display System (KDS) &amp; Line Operations</h1>
+        <p>Interactive demonstration of the back-of-house kitchen display system for line cooks, grill chefs, and expeditors.</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trial.html">Free Trial &amp; Inquiries</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Back-of-House Digital Kitchen Display Terminal</h2>
+            <p>Paper ticket printers jam, run out of ribbon, and become stained with oil or sauce during a dinner rush. The BistroFlow Kitchen Display System replaces paper with clear, color-coded monitor screens positioned above cooking stations:</p>
+            <p>
+                <img src="images/kds-display.png" alt="Illustration of a digital Kitchen Display System screen showing real-time prep orders and bump buttons" width="600" height="300">
+            </p>
+        </section>
+
+        <section>
+            <h2>Live Kitchen Order Ticket Queue</h2>
+            <p>The queue table below details active kitchen tickets currently cooking on the hot line, sorted by preparation station, target table, and elapsed preparation time:</p>
+            <table border="1">
+                <caption>Active back-of-house kitchen ticket dispatch status</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Ticket #</th>
+                        <th scope="col">Dining Origin</th>
+                        <th scope="col">Ordered Dishes &amp; Modifiers</th>
+                        <th scope="col">Cook Station</th>
+                        <th scope="col">Elapsed Time</th>
+                        <th scope="col">Ticket Urgency</th>
+                        <th scope="col">Current Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Ticket #104</th>
+                        <td>Table 04 (Dine-In)</td>
+                        <td>1x Prime Ribeye (Medium), 1x Atlantic Salmon (Asparagus), 2x Garlic Breadsticks</td>
+                        <td>Grill &amp; Saute</td>
+                        <td>14 minutes</td>
+                        <td>Priority / Rush</td>
+                        <td>Plating in Progress</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Ticket #105</th>
+                        <td>Table 07 (Dine-In)</td>
+                        <td>2x Margherita Pizza, 1x Caesar Salad (Dressing on Side)</td>
+                        <td>Pizza Oven &amp; Pantry</td>
+                        <td>6 minutes</td>
+                        <td>Normal Pace</td>
+                        <td>Cooking in Oven</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Ticket #106</th>
+                        <td>Front Takeout Counter</td>
+                        <td>1x Deluxe Cheeseburger (Well-Done), 1x Truffle Herb Fries</td>
+                        <td>Grill &amp; Fryer</td>
+                        <td>1 minute</td>
+                        <td>Newly Received</td>
+                        <td>Queued for Prep</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Ticket #107</th>
+                        <td>Table 12 (Private Booth)</td>
+                        <td>2x Molten Lava Cakes, 1x Espresso Tiramisu</td>
+                        <td>Pastry &amp; Dessert Station</td>
+                        <td>8 minutes</td>
+                        <td>Normal Pace</td>
+                        <td>Ready for Runner</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="4">Kitchen Line Performance Summary</th>
+                        <td colspan="3">Average Ticket Fulfillment: 11.4 Minutes | Active Orders: 4</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section>
+            <h2>Chef Station Bump Bar &amp; Ticket Status Updater</h2>
+            <p>Line chefs or the expediting supervisor can mark tickets as cooking, plated, or bumped (completed) using the simulation controls below:</p>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Kitchen Station &amp; Supervisor Verification</legend>
+                    <p>
+                        <label for="chef-station">Select Cooking Station:</label>
+                        <select id="chef-station" name="chef_station" required>
+                            <option value="">-- Choose Prep Station --</option>
+                            <option value="station-grill" selected>Station 1: Hot Grill &amp; Saute</option>
+                            <option value="station-pizza">Station 2: Wood-Fired Pizza Oven</option>
+                            <option value="station-fryer">Station 3: Fryer &amp; Appetizers</option>
+                            <option value="station-pastry">Station 4: Pastry &amp; Cold Pantry</option>
+                            <option value="station-expo">Expeditor Final Plating Window</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="chef-name">Expeditor / Sous Chef Name:</label>
+                        <input type="text" id="chef-name" name="chef_name" value="Marcus Vance" required>
+                    </p>
+                    <p>
+                        <label for="chef-email">Kitchen Supervisor Email:</label>
+                        <input type="email" id="chef-email" name="chef_email" placeholder="chef.marcus@bistroflow.com" required>
+                    </p>
+                    <p>
+                        <label for="active-ticket-id">Select Target Ticket Number:</label>
+                        <select id="active-ticket-id" name="active_ticket_id" required>
+                            <option value="">-- Select Active Ticket --</option>
+                            <option value="t-104">Ticket #104 - Table 04 (14 min)</option>
+                            <option value="t-105">Ticket #105 - Table 07 (6 min)</option>
+                            <option value="t-106">Ticket #106 - Takeout (1 min)</option>
+                            <option value="t-107">Ticket #107 - Table 12 (8 min)</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Order Progression &amp; Bump Action</legend>
+                    <p>
+                        Select New Ticket Status:
+                        <br>
+                        <input type="radio" id="status-cook" name="ticket_action" value="cooking" checked required>
+                        <label for="status-cook">Mark In Progress (Cooking / Assembling)</label>
+                        <br>
+                        <input type="radio" id="status-plated" name="ticket_action" value="plated">
+                        <label for="status-plated">Mark Plated (Ready for Food Runner)</label>
+                        <br>
+                        <input type="radio" id="status-bump" name="ticket_action" value="bumped">
+                        <label for="status-bump">Bump Ticket (Clear from Display Screen)</label>
+                    </p>
+                    <p>
+                        <label for="cook-notes">Line Chef Modification or Delay Reason (Optional):</label><br>
+                        <textarea id="cook-notes" name="cook_notes" rows="4" cols="45" placeholder="e.g. Ribeye resting for 3 minutes before carving..."></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <input type="submit" value="Update Ticket Status on Kitchen Screen">
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <h2>Kitchen Display Operating Standards</h2>
+            <p>Rules followed by our kitchen staff to ensure food quality and timely ticket execution:</p>
+            <ol>
+                <li>Review all tickets instantly upon arrival and check for high-visibility allergen warnings.</li>
+                <li>Coordinate cook times so that entrees requiring longer cook cycles finish concurrently with quick-prep items.</li>
+                <li>Tap the bump bar or touchscreen station to notify floor servers the instant dishes reach the pass.</li>
+                <li>If a ticket exceeds 15 minutes, notify the expediting chef immediately to assist the station.</li>
+            </ol>
+            <p><a href="about.html">&laquo; Return to About Us &amp; Platform Capabilities</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BistroFlow Restaurant Management Systems by ሰራ Software Solutions. All rights reserved.</p>
+        <p>Kitchen hardware support: <a href="mailto:kds-support@bistroflow.com">kds-support@bistroflow.com</a></p>
+        <p>
+            Site Navigation:
+            <a href="index.html">Home</a> |
+            <a href="about.html">About Us</a> |
+            <a href="trial.html">Free Trial &amp; Inquiries</a>
+        </p>
+    </footer>
+
+</body>
+</html>
