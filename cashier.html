@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BistroFlow - Cashier Terminal &amp; Order Billing</title>
+</head>
+<body>
+
+    <header>
+        <img src="images/restaurant-logo.png" alt="BistroFlow restaurant management system logo" width="100" height="100">
+        <h1>BistroFlow - Cashier Terminal &amp; Order Billing</h1>
+        <p>Point of sale register station for taking orders, calculating totals, and processing payments.</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Manager Dashboard</a></li>
+                <li><a href="cashier.html">Cashier Terminal</a></li>
+                <li><a href="trial.html">Start 3-Day Free Trial</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>POS Register Terminal Interface</h2>
+            <p>Active hardware workstation station: Terminal #02 (Front Counter).</p>
+            <img src="images/pos-system.png" alt="Illustration of a modern restaurant POS touchscreen billing terminal and cash register" width="600" height="300">
+        </section>
+
+        <section>
+            <h2>Current Ticket Summary: Table 04 (Dine-In)</h2>
+            <p>Server: Sarah Jenkins | Order Opened: 12:24 PM | Guests: 3</p>
+            <table>
+                <caption>Itemized food and beverage bill for Table 04</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Item Description</th>
+                        <th scope="col">Quantity</th>
+                        <th scope="col">Unit Price ($)</th>
+                        <th scope="col">Line Total ($)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Garlic Herb Breadsticks</th>
+                        <td>2</td>
+                        <td>6.50</td>
+                        <td>13.00</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Wood-Fired Margherita Pizza</th>
+                        <td>1</td>
+                        <td>16.00</td>
+                        <td>16.00</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Grilled Atlantic Salmon with Asparagus</th>
+                        <td>1</td>
+                        <td>24.50</td>
+                        <td>24.50</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">San Pellegrino Sparkling Mineral Water (750ml)</th>
+                        <td>2</td>
+                        <td>4.50</td>
+                        <td>9.00</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Warm Molten Chocolate Lava Cake</th>
+                        <td>2</td>
+                        <td>9.00</td>
+                        <td>18.00</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="3">Subtotal</th>
+                        <td>80.50</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" colspan="3">State &amp; Local Sales Tax (8.0%)</th>
+                        <td>6.44</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" colspan="3">Staff Gratuity Tip (15%)</th>
+                        <td>12.08</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" colspan="3">Grand Total Due</th>
+                        <td>99.02</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section>
+            <h2>Submit Order Payment &amp; Print Receipt</h2>
+            <p>Please enter the transaction details below to finalize the payment and print the guest receipt:</p>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Order Details</legend>
+                    <p>
+                        <label for="cashier-name">Cashier Full Name:</label>
+                        <input type="text" id="cashier-name" name="cashier_name" value="Michael Roberts" required>
+                    </p>
+                    <p>
+                        <label for="table-select">Select Table or Station:</label>
+                        <select id="table-select" name="table_number" required>
+                            <option value="table-04">Table 04 - Dine-In ($99.02)</option>
+                            <option value="table-01">Table 01 - Dine-In ($45.20)</option>
+                            <option value="table-09">Table 09 - Patio ($68.50)</option>
+                            <option value="takeout-counter">Takeout Counter ($24.00)</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="order-type">Dining Order Type:</label>
+                        <select id="order-type" name="order_type" required>
+                            <option value="dine-in">Dine-In</option>
+                            <option value="takeout">Takeout / Pick-up</option>
+                            <option value="delivery">Delivery</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Payment Information</legend>
+                    <p>
+                        Payment Method:
+                        <input type="radio" id="pay-card" name="payment_method" value="credit_card" checked required>
+                        <label for="pay-card">Credit / Debit Card</label>
+
+                        <input type="radio" id="pay-cash" name="payment_method" value="cash">
+                        <label for="pay-cash">Cash</label>
+
+                        <input type="radio" id="pay-mobile" name="payment_method" value="mobile_wallet">
+                        <label for="pay-mobile">Mobile Pay (Apple/Google)</label>
+                    </p>
+                    <p>
+                        <label for="customer-email">Customer Email Address (for digital e-receipt):</label>
+                        <input type="email" id="customer-email" name="customer_email" placeholder="customer@example.com" required>
+                    </p>
+                    <p>
+                        <label for="amount-paid">Total Amount Tendered ($):</label>
+                        <input type="number" id="amount-paid" name="amount_paid" min="0" step="0.01" value="99.02" required>
+                    </p>
+                    <p>
+                        <label for="promo-code">Promotional Coupon or Staff Discount Code:</label>
+                        <input type="text" id="promo-code" name="promo_code" placeholder="Optional discount code">
+                    </p>
+                    <p>
+                        <label for="order-notes">Special Kitchen or Billing Notes:</label><br>
+                        <textarea id="order-notes" name="order_notes" rows="4" cols="45" placeholder="Enter any customer requests or special notes here..."></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <input type="submit" value="Submit Payment &amp; Close Ticket">
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <h2>Cashier Operational Guidelines</h2>
+            <p>Important instructions for cashiers before closing any register transaction:</p>
+            <ol>
+                <li>Always confirm that all ordered items have been delivered to the table.</li>
+                <li>Verify if the diner has any loyalty rewards or valid discount coupons.</li>
+                <li>Enter the customer email accurately to issue an electronic itemized receipt.</li>
+                <li>Collect cash or tap card on terminal, then click the Submit button to finalize the ticket.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BistroFlow Restaurant Management Systems. All rights reserved.</p>
+        <p>Register support contact: <a href="mailto:cashier-help@bistroflow.com">cashier-help@bistroflow.com</a></p>
+        <p>
+            Quick Links:
+            <a href="index.html">Manager Dashboard</a> |
+            <a href="cashier.html">Cashier Terminal</a> |
+            <a href="trial.html">Start 3-Day Free Trial</a>
+        </p>
+    </footer>
+
+</body>
+</html>
+
