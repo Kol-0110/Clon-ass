@@ -3,34 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BistroFlow - Cashier Terminal &amp; Order Billing</title>
+    <title>BistroFlow - Cashier Terminal &amp; Order Billing System</title>
 </head>
 <body>
 
     <header>
-        <img src="images/restaurant-logo.png" alt="BistroFlow restaurant management system logo" width="100" height="100">
-        <h1>BistroFlow - Cashier Terminal &amp; Order Billing</h1>
-        <p>Point of sale register station for taking orders, calculating totals, and processing payments.</p>
+        <img src="images/restaurant-logo.png" alt="BistroFlow restaurant software brand logo" width="100" height="100">
+        <h1>BistroFlow - Cashier Terminal &amp; Order Billing System</h1>
+        <p>Interactive demonstration of the front-of-house cashier terminal for ringing up orders, calculating taxes, and closing guest checks.</p>
         <nav>
             <ul>
-                <li><a href="index.html">Manager Dashboard</a></li>
-                <li><a href="cashier.html">Cashier Terminal</a></li>
-                <li><a href="trial.html">Start 3-Day Free Trial</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trial.html">Free Trial &amp; Inquiries</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
         <section>
-            <h2>POS Register Terminal Interface</h2>
-            <p>Active hardware workstation station: Terminal #02 (Front Counter).</p>
-            <img src="images/pos-system.png" alt="Illustration of a modern restaurant POS touchscreen billing terminal and cash register" width="600" height="300">
+            <h2>POS Register Terminal Workstation</h2>
+            <p>The cashier terminal is the final operational hub for dining room guest settlement and takeout counter sales. Cashiers can access active dining tickets opened by servers or input quick takeout orders directly on this touchscreen station:</p>
+            <p>
+                <img src="images/pos-system.png" alt="Illustration of a modern restaurant POS touchscreen billing terminal and cash register" width="600" height="300">
+            </p>
         </section>
 
         <section>
-            <h2>Current Ticket Summary: Table 04 (Dine-In)</h2>
-            <p>Server: Sarah Jenkins | Order Opened: 12:24 PM | Guests: 3</p>
-            <table>
+            <h2>Current Ticket Calculation: Table 04 (Dine-In)</h2>
+            <p>The table below shows an active dining ticket received from the dining room floor, itemized with unit costs, subtotal, local tax, and gratuity:</p>
+            <table border="1">
                 <caption>Itemized food and beverage bill for Table 04</caption>
                 <thead>
                     <tr>
@@ -78,15 +80,15 @@
                         <td>80.50</td>
                     </tr>
                     <tr>
-                        <th scope="row" colspan="3">State &amp; Local Sales Tax (8.0%)</th>
+                        <th scope="row" colspan="3">State &amp; Municipal Sales Tax (8.0%)</th>
                         <td>6.44</td>
                     </tr>
                     <tr>
-                        <th scope="row" colspan="3">Staff Gratuity Tip (15%)</th>
+                        <th scope="row" colspan="3">Staff Gratuity Tip (15.0%)</th>
                         <td>12.08</td>
                     </tr>
                     <tr>
-                        <th scope="row" colspan="3">Grand Total Due</th>
+                        <th scope="row" colspan="3">Grand Total Due ($)</th>
                         <td>99.02</td>
                     </tr>
                 </tfoot>
@@ -94,8 +96,8 @@
         </section>
 
         <section>
-            <h2>Submit Order Payment &amp; Print Receipt</h2>
-            <p>Please enter the transaction details below to finalize the payment and print the guest receipt:</p>
+            <h2>Submit Order Payment &amp; Issue Guest Receipt</h2>
+            <p>Enter payment information below to process tender, balance the cash drawer, and issue an itemized electronic receipt:</p>
             <form action="#" method="post">
                 <fieldset>
                     <legend>Order Details</legend>
@@ -106,6 +108,7 @@
                     <p>
                         <label for="table-select">Select Table or Station:</label>
                         <select id="table-select" name="table_number" required>
+                            <option value="">-- Select Table or Station --</option>
                             <option value="table-04">Table 04 - Dine-In ($99.02)</option>
                             <option value="table-01">Table 01 - Dine-In ($45.20)</option>
                             <option value="table-09">Table 09 - Patio ($68.50)</option>
@@ -115,6 +118,7 @@
                     <p>
                         <label for="order-type">Dining Order Type:</label>
                         <select id="order-type" name="order_type" required>
+                            <option value="">-- Select Order Type --</option>
                             <option value="dine-in">Dine-In</option>
                             <option value="takeout">Takeout / Pick-up</option>
                             <option value="delivery">Delivery</option>
@@ -161,27 +165,27 @@
 
         <section>
             <h2>Cashier Operational Guidelines</h2>
-            <p>Important instructions for cashiers before closing any register transaction:</p>
+            <p>Follow these standard operating instructions before closing any register transaction:</p>
             <ol>
                 <li>Always confirm that all ordered items have been delivered to the table.</li>
                 <li>Verify if the diner has any loyalty rewards or valid discount coupons.</li>
                 <li>Enter the customer email accurately to issue an electronic itemized receipt.</li>
                 <li>Collect cash or tap card on terminal, then click the Submit button to finalize the ticket.</li>
             </ol>
+            <p><a href="about.html">&laquo; Return to About Us &amp; Platform Capabilities</a></p>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 BistroFlow Restaurant Management Systems. All rights reserved.</p>
+        <p>&copy; 2026 BistroFlow Restaurant Management Systems by ሰራ Software Solutions. All rights reserved.</p>
         <p>Register support contact: <a href="mailto:cashier-help@bistroflow.com">cashier-help@bistroflow.com</a></p>
         <p>
-            Quick Links:
-            <a href="index.html">Manager Dashboard</a> |
-            <a href="cashier.html">Cashier Terminal</a> |
-            <a href="trial.html">Start 3-Day Free Trial</a>
+            Site Navigation:
+            <a href="index.html">Home</a> |
+            <a href="about.html">About Us</a> |
+            <a href="trial.html">Free Trial &amp; Inquiries</a>
         </p>
     </footer>
 
 </body>
 </html>
-
