@@ -4,20 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BistroFlow - Waiter Handheld &amp; Tableside Ordering System</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <img src="images/restaurant-logo.png" alt="BistroFlow restaurant software brand logo" width="100" height="100">
-        <h1>BistroFlow - Waiter Handheld &amp; Tableside Ordering System</h1>
-        <p>Interactive demonstration of the mobile server handheld system for taking orders, managing dining sections, and sending tickets to the kitchen.</p>
-        <nav>
-            <ul>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="brand">BistroFlow</a>
+            <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="trial.html">Free Trial &amp; Inquiries</a></li>
             </ul>
-        </nav>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <img src="images/restaurant-logo.png" alt="BistroFlow restaurant software brand logo" width="100" height="100">
+        <div>
+            <h1>BistroFlow - Waiter Handheld &amp; Tableside Ordering System</h1>
+            <p>Interactive demonstration of the mobile server handheld system for taking orders, managing dining sections, and sending tickets to the kitchen.</p>
+        </div>
     </header>
 
     <main>
@@ -25,80 +32,82 @@
             <h2>Handheld Server Terminal Station</h2>
             <p>Our mobile tableside terminal frees waitstaff from handwritten notepads. Waiters carry lightweight, drop-resistant tablets to capture seat-specific meal choices, enter custom culinary modifiers, and transmit tickets to the kitchen in real time right from the dining table:</p>
             <p>
-                <img src="images/waiter-terminal.png" alt="Illustration of a mobile handheld touchscreen terminal used by restaurant waiters for taking table orders" width="600" height="300">
+                <img class="content-img" src="images/waiter-terminal.png" alt="Illustration of a mobile handheld touchscreen terminal used by restaurant waiters for taking table orders" width="600" height="300">
             </p>
         </section>
 
         <section>
             <h2>Dining Floor Active Tables Status</h2>
             <p>The status table below illustrates live table occupancy across dining room sections, showing assigned servers and current dining progression:</p>
-            <table border="1">
-                <caption>Active dining floor sections and server table assignments</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Table Number</th>
-                        <th scope="col">Floor Zone</th>
-                        <th scope="col">Seating Capacity</th>
-                        <th scope="col">Guest Count</th>
-                        <th scope="col">Assigned Server</th>
-                        <th scope="col">Service Progression</th>
-                        <th scope="col">Ticket Total ($)</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Table 01</th>
-                        <td>Main Dining Room</td>
-                        <td>4 Guests</td>
-                        <td>2 Guests</td>
-                        <td>Sarah Jenkins</td>
-                        <td>Appetizers Served</td>
-                        <td>45.20</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Table 04</th>
-                        <td>Main Dining Room</td>
-                        <td>4 Guests</td>
-                        <td>3 Guests</td>
-                        <td>Sarah Jenkins</td>
-                        <td>Bill Printed / Payment Pending</td>
-                        <td>99.02</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Table 07</th>
-                        <td>Main Dining Room</td>
-                        <td>6 Guests</td>
-                        <td>4 Guests</td>
-                        <td>Alex Davies</td>
-                        <td>Entrees In Kitchen</td>
-                        <td>63.00</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Table 09</th>
-                        <td>Outdoor Patio</td>
-                        <td>2 Guests</td>
-                        <td>2 Guests</td>
-                        <td>David Lopez</td>
-                        <td>Seated / Taking Orders</td>
-                        <td>0.00</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Table 12</th>
-                        <td>Private Booths</td>
-                        <td>8 Guests</td>
-                        <td>6 Guests</td>
-                        <td>Maria Keller</td>
-                        <td>Desserts Plated</td>
-                        <td>142.50</td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr>
-                        <th scope="row" colspan="3">Dining Room Capacity Summary</th>
-                        <td colspan="4">5 Tables Active | 17 Guests Seated | 3 Floor Servers On Duty</td>
-                    </tr>
-                </tfoot>
-            </table>
+            <div class="table-wrap">
+                <table>
+                    <caption>Active dining floor sections and server table assignments</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Table Number</th>
+                            <th scope="col">Floor Zone</th>
+                            <th scope="col">Seating Capacity</th>
+                            <th scope="col">Guest Count</th>
+                            <th scope="col">Assigned Server</th>
+                            <th scope="col">Service Progression</th>
+                            <th scope="col">Ticket Total ($)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Table 01</th>
+                            <td>Main Dining Room</td>
+                            <td>4 Guests</td>
+                            <td>2 Guests</td>
+                            <td>Sarah Jenkins</td>
+                            <td>Appetizers Served</td>
+                            <td>45.20</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Table 04</th>
+                            <td>Main Dining Room</td>
+                            <td>4 Guests</td>
+                            <td>3 Guests</td>
+                            <td>Sarah Jenkins</td>
+                            <td>Bill Printed / Payment Pending</td>
+                            <td>99.02</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Table 07</th>
+                            <td>Main Dining Room</td>
+                            <td>6 Guests</td>
+                            <td>4 Guests</td>
+                            <td>Alex Davies</td>
+                            <td>Entrees In Kitchen</td>
+                            <td>63.00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Table 09</th>
+                            <td>Outdoor Patio</td>
+                            <td>2 Guests</td>
+                            <td>2 Guests</td>
+                            <td>David Lopez</td>
+                            <td>Seated / Taking Orders</td>
+                            <td>0.00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Table 12</th>
+                            <td>Private Booths</td>
+                            <td>8 Guests</td>
+                            <td>6 Guests</td>
+                            <td>Maria Keller</td>
+                            <td>Desserts Plated</td>
+                            <td>142.50</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row" colspan="3">Dining Room Capacity Summary</th>
+                            <td colspan="4">5 Tables Active | 17 Guests Seated | 3 Floor Servers On Duty</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
         </section>
 
         <section>
@@ -134,7 +143,7 @@
 
                 <fieldset>
                     <legend>Order Dish Selections</legend>
-                    <p>Select Appetizers &amp; Starters:</p>
+                    <p><strong>Select Appetizers &amp; Starters:</strong></p>
                     <p>
                         <input type="checkbox" id="app-breadsticks" name="dish_item" value="breadsticks" checked>
                         <label for="app-breadsticks">Garlic Herb Breadsticks ($6.50)</label>
@@ -146,7 +155,7 @@
                         <label for="app-calamari">Crispy Calamari with Marinara ($12.50)</label>
                     </p>
 
-                    <p>Select Entrees &amp; Mains:</p>
+                    <p><strong>Select Entrees &amp; Mains:</strong></p>
                     <p>
                         <input type="checkbox" id="main-pizza" name="dish_item" value="pizza" checked>
                         <label for="main-pizza">Wood-Fired Margherita Pizza ($16.00)</label>
@@ -168,7 +177,7 @@
                         </select>
                     </p>
                     <p>
-                        <label for="allergen-notes">Kitchen Modifiers &amp; Allergen Alerts:</label><br>
+                        <label for="allergen-notes">Kitchen Modifiers &amp; Allergen Alerts:</label>
                         <textarea id="allergen-notes" name="allergen_notes" rows="4" cols="45" placeholder="e.g. Seat 2: Dressing on the side. Seat 3: Severe peanut allergy..."></textarea>
                     </p>
                 </fieldset>
@@ -182,14 +191,14 @@
         <section>
             <h2>Waiter Service &amp; Table Hospitality Protocol</h2>
             <p>Standard service steps when utilizing the BistroFlow mobile tableside handheld:</p>
-            <ol>
+            <ol class="step-list">
                 <li>Greet guests promptly upon seating and tap the assigned table on the handheld floor map.</li>
                 <li>Record beverage and appetizer selections first, dispatching immediately to the service bar and kitchen.</li>
                 <li>Enter main entree selections along with guest seat numbers to prevent dish auctioning during food runner delivery.</li>
                 <li>Monitor mobile terminal vibration alerts indicating that cooking stations have marked plates ready.</li>
                 <li>Print or digitally present the itemized check to the table when guests indicate they are ready to settle.</li>
             </ol>
-            <p><a href="about.html">&laquo; Return to About Us &amp; Platform Capabilities</a></p>
+            <p><a class="btn" href="about.html">&laquo; Return to About Us &amp; Platform Capabilities</a></p>
         </section>
     </main>
 

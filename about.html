@@ -4,27 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BistroFlow - About Us &amp; Platform Capabilities</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <img src="images/restaurant-logo.png" alt="BistroFlow restaurant software logo" width="100" height="100">
-        <h1>About Us - Our Comprehensive Restaurant Solutions</h1>
-        <p>Learn about BistroFlow by ሰራ Software Solutions, our mission to modernize dining operations, and how each department role interacts within our unified platform.</p>
-        <nav>
-            <p><strong>Main Website Navigation:</strong></p>
-            <ul>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="brand">BistroFlow</a>
+            <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
                 <li><a href="trial.html">Free Trial &amp; Inquiries</a></li>
             </ul>
-            <p><strong>Interactive Operational System Demos (Special Access):</strong></p>
-            <ul>
-                <li><a href="cashier.html">Cashier Terminal System Demo &raquo;</a></li>
-                <li><a href="waiter.html">Waiter Ordering System Demo &raquo;</a></li>
-                <li><a href="kds.html">Kitchen Display System (KDS) Demo &raquo;</a></li>
-            </ul>
-        </nav>
+        </div>
+        <div class="sub-nav">
+            <div class="sub-nav-inner">
+                <span class="sub-nav-label">System Demos:</span>
+                <ul>
+                    <li><a href="cashier.html">Cashier Terminal Demo &raquo;</a></li>
+                    <li><a href="waiter.html">Waiter Ordering Demo &raquo;</a></li>
+                    <li><a href="kds.html">Kitchen Display System (KDS) Demo &raquo;</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <img src="images/restaurant-logo.png" alt="BistroFlow restaurant software logo" width="100" height="100">
+        <div>
+            <h1>About Us - Our Comprehensive Restaurant Solutions</h1>
+            <p>Learn about BistroFlow by ሰራ Software Solutions, our mission to modernize dining operations, and how each department role interacts within our unified platform.</p>
+        </div>
     </header>
 
     <main>
@@ -33,28 +43,34 @@
             <p>At BistroFlow, we develop specialized hospitality technology designed to unite front-of-house hospitality, back-of-house culinary production, and administrative leadership into one harmonious workflow.</p>
             <p>Traditional restaurant setups rely on disconnected cash registers, handwritten ticket slips, and paper shift schedules. Our software replaces those bottlenecks with instantaneous digital communication. Every table order, ticket bump, shift punch, and payment transaction updates in real time across the entire venue.</p>
             <p>
-                <img src="images/pos-system.png" alt="Overview of the BistroFlow connected restaurant hardware and touch terminal system" width="600" height="300">
+                <img class="content-img" src="images/pos-system.png" alt="Overview of the BistroFlow connected restaurant hardware and touch terminal system" width="600" height="300">
             </p>
         </section>
 
         <section>
             <h2>Interactive Frontline Systems (Explore Live Demos)</h2>
             <p>Three of our frontline operational modules feature complete interactive simulation pages so you can experience how food orders move from tableside to the kitchen line and final checkout:</p>
-            <ul>
-                <li>
-                    <strong>Cashier System:</strong> The high-speed front-counter billing station that calculates ticket totals, adds regional taxes and tips, accepts credit cards, mobile wallets, or cash, and prints detailed customer receipts.
-                    <br>
-                    <a href="cashier.html">Launch the Interactive Cashier System Page &raquo;</a>
+            <ul class="card-grid">
+                <li class="sub-card">
+                    <div>
+                        <h3>Cashier System</h3>
+                        <p>The high-speed front-counter billing station that calculates ticket totals, adds regional taxes and tips, accepts credit cards, mobile wallets, or cash, and prints detailed customer receipts.</p>
+                    </div>
+                    <a class="btn" href="cashier.html">Launch Cashier System &raquo;</a>
                 </li>
-                <li>
-                    <strong>Waiter Ordering System:</strong> The handheld tableside companion for floor servers to open dining checks, record party size, select appetizers and entrees with custom dietary modifications, and dispatch tickets directly to cooking stations.
-                    <br>
-                    <a href="waiter.html">Launch the Interactive Waiter Ordering System Page &raquo;</a>
+                <li class="sub-card">
+                    <div>
+                        <h3>Waiter Ordering System</h3>
+                        <p>The handheld tableside companion for floor servers to open dining checks, record party size, select appetizers and entrees with custom dietary modifications, and dispatch tickets directly to cooking stations.</p>
+                    </div>
+                    <a class="btn" href="waiter.html">Launch Waiter System &raquo;</a>
                 </li>
-                <li>
-                    <strong>Kitchen Display System (KDS):</strong> The paperless digital screen for line chefs and kitchen expeditors that sorts orders by prep station, tracks cooking timers, flags urgent orders, and allows cooks to bump fulfilled tickets.
-                    <br>
-                    <a href="kds.html">Launch the Interactive Kitchen Display System (KDS) Page &raquo;</a>
+                <li class="sub-card">
+                    <div>
+                        <h3>Kitchen Display System (KDS)</h3>
+                        <p>The paperless digital screen for line chefs and kitchen expeditors that sorts orders by prep station, tracks cooking timers, flags urgent orders, and allows cooks to bump fulfilled tickets.</p>
+                    </div>
+                    <a class="btn" href="kds.html">Launch KDS System &raquo;</a>
                 </li>
             </ul>
         </section>
@@ -62,109 +78,112 @@
         <section>
             <h2>Role-Based Management &amp; Administrative Capabilities</h2>
             <p>Alongside our interactive frontline tools, BistroFlow incorporates comprehensive back-office and leadership modules designed to give managers, executives, and administrators complete operational oversight right from this platform:</p>
-            
-            <article>
-                <h3>Human Resources (HR) Module</h3>
-                <p><strong>How It Works:</strong> The HR module automates employee scheduling, digital clock-in and clock-out via employee PINs, and overtime tracking. It aggregates server gratuities for fair tip pooling distributions, manages staff leave requests, and generates automated payroll compliance summaries for weekly wages.</p>
-            </article>
+            <div class="card-grid">
+                <article class="sub-card">
+                    <h3>Human Resources (HR) Module</h3>
+                    <p><strong>How It Works:</strong> The HR module automates employee scheduling, digital clock-in and clock-out via employee PINs, and overtime tracking. It aggregates server gratuities for fair tip pooling distributions, manages staff leave requests, and generates automated payroll compliance summaries for weekly wages.</p>
+                </article>
 
-            <article>
-                <h3>Sales Performance &amp; Revenue Module</h3>
-                <p><strong>How It Works:</strong> The Sales module records every completed transaction in real time. It calculates net revenue, tracks beverage versus food category margins, highlights peak service hours, monitors promotional discounts or employee voids, and generates automated end-of-day reconciliation reports for accounting.</p>
-            </article>
+                <article class="sub-card">
+                    <h3>Sales Performance &amp; Revenue Module</h3>
+                    <p><strong>How It Works:</strong> The Sales module records every completed transaction in real time. It calculates net revenue, tracks beverage versus food category margins, highlights peak service hours, monitors promotional discounts or employee voids, and generates automated end-of-day reconciliation reports for accounting.</p>
+                </article>
 
-            <article>
-                <h3>Floor &amp; Shift Manager Module</h3>
-                <p><strong>How It Works:</strong> The Manager module provides floor supervisors with a real-time visual table map showing table turnover and active seating zones. Shift managers can authorize price discounts, reassign dining sections, monitor kitchen queue bottlenecks, and complete mandatory shift-opening and closing checklists.</p>
-            </article>
+                <article class="sub-card">
+                    <h3>Floor &amp; Shift Manager Module</h3>
+                    <p><strong>How It Works:</strong> The Manager module provides floor supervisors with a real-time visual table map showing table turnover and active seating zones. Shift managers can authorize price discounts, reassign dining sections, monitor kitchen queue bottlenecks, and complete mandatory shift-opening and closing checklists.</p>
+                </article>
 
-            <article>
-                <h3>Restaurant Owner Portal</h3>
-                <p><strong>How It Works:</strong> The Owner module gives restaurant proprietors high-level executive intelligence accessible from any mobile browser or laptop. Owners can review high-margin dishes, track overall venue profitability, compare multi-location revenue trends, inspect ingredient supplier costs, and monitor business health without being physically present on the floor.</p>
-            </article>
+                <article class="sub-card">
+                    <h3>Restaurant Owner Portal</h3>
+                    <p><strong>How It Works:</strong> The Owner module gives restaurant proprietors high-level executive intelligence accessible from any mobile browser or laptop. Owners can review high-margin dishes, track overall venue profitability, compare multi-location revenue trends, inspect ingredient supplier costs, and monitor business health without being physically present on the floor.</p>
+                </article>
 
-            <article>
-                <h3>System Administration &amp; Security Module</h3>
-                <p><strong>How It Works:</strong> The Admin module controls the fundamental system architecture. Administrators configure role-based access control (RBAC) permissions, pair new wireless POS and tablet devices, set municipal sales tax rates, create and update menu catalog prices, configure receipt templates, and inspect audit logs for internal fraud prevention.</p>
-            </article>
+                <article class="sub-card">
+                    <h3>System Administration &amp; Security Module</h3>
+                    <p><strong>How It Works:</strong> The Admin module controls the fundamental system architecture. Administrators configure role-based access control (RBAC) permissions, pair new wireless POS and tablet devices, set municipal sales tax rates, create and update menu catalog prices, configure receipt templates, and inspect audit logs for internal fraud prevention.</p>
+                </article>
+            </div>
         </section>
 
         <section>
             <h2>Hospitality Department Role &amp; Module Comparison</h2>
             <p>The table below summarizes each role across our restaurant management ecosystem, their core responsibilities, and where to access their full interface:</p>
-            <table border="1">
-                <caption>Overview of BistroFlow restaurant ecosystem roles and access points</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Department Role</th>
-                        <th scope="col">Primary User</th>
-                        <th scope="col">Key Responsibility</th>
-                        <th scope="col">System Access Type</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Cashier System</th>
-                        <td>Front Cashiers &amp; Counter Staff</td>
-                        <td>Order billing, tax calculation, receipt generation, and payment processing</td>
-                        <td><a href="cashier.html">Interactive Demo Page</a></td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Waiter System</th>
-                        <td>Dining Room Waiters &amp; Servers</td>
-                        <td>Tableside ordering, seat allocation, order modification, and kitchen dispatch</td>
-                        <td><a href="waiter.html">Interactive Demo Page</a></td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Kitchen Display System (KDS)</th>
-                        <td>Line Cooks, Sous Chefs, Expeditors</td>
-                        <td>Real-time ticket display, station routing, cook timers, and order bumping</td>
-                        <td><a href="kds.html">Interactive Demo Page</a></td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Human Resources (HR)</th>
-                        <td>HR Coordinators &amp; General Managers</td>
-                        <td>Staff scheduling, digital timecards, overtime logs, and tip pooling distribution</td>
-                        <td>Described on About Us Page</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Sales Analytics</th>
-                        <td>Accountants &amp; Financial Officers</td>
-                        <td>Real-time revenue tracking, category sales volume, discounts, and audit reports</td>
-                        <td>Described on About Us Page</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Floor Manager</th>
-                        <td>Shift Supervisors &amp; Floor Managers</td>
-                        <td>Live table occupancy, staff section assignments, void approvals, and shift closeouts</td>
-                        <td>Described on About Us Page</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Restaurant Owner</th>
-                        <td>Proprietors &amp; Franchise Investors</td>
-                        <td>Executive profitability analytics, multi-branch comparisons, and mobile BI</td>
-                        <td>Described on About Us Page</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">System Administrator</th>
-                        <td>IT Managers &amp; Operations Leads</td>
-                        <td>Role permissions, terminal hardware pairing, tax setup, and audit security</td>
-                        <td>Described on About Us Page</td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr>
-                        <th scope="row" colspan="3">Total Connected Roles Managed Under BistroFlow</th>
-                        <td>8 Integrated Systems</td>
-                    </tr>
-                </tfoot>
-            </table>
+            <div class="table-wrap">
+                <table>
+                    <caption>Overview of BistroFlow restaurant ecosystem roles and access points</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Department Role</th>
+                            <th scope="col">Primary User</th>
+                            <th scope="col">Key Responsibility</th>
+                            <th scope="col">System Access Type</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Cashier System</th>
+                            <td>Front Cashiers &amp; Counter Staff</td>
+                            <td>Order billing, tax calculation, receipt generation, and payment processing</td>
+                            <td><a href="cashier.html">Interactive Demo Page</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Waiter System</th>
+                            <td>Dining Room Waiters &amp; Servers</td>
+                            <td>Tableside ordering, seat allocation, order modification, and kitchen dispatch</td>
+                            <td><a href="waiter.html">Interactive Demo Page</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Kitchen Display System (KDS)</th>
+                            <td>Line Cooks, Sous Chefs, Expeditors</td>
+                            <td>Real-time ticket display, station routing, cook timers, and order bumping</td>
+                            <td><a href="kds.html">Interactive Demo Page</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Human Resources (HR)</th>
+                            <td>HR Coordinators &amp; General Managers</td>
+                            <td>Staff scheduling, digital timecards, overtime logs, and tip pooling distribution</td>
+                            <td>Described on About Us Page</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Sales Analytics</th>
+                            <td>Accountants &amp; Financial Officers</td>
+                            <td>Real-time revenue tracking, category sales volume, discounts, and audit reports</td>
+                            <td>Described on About Us Page</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Floor Manager</th>
+                            <td>Shift Supervisors &amp; Floor Managers</td>
+                            <td>Live table occupancy, staff section assignments, void approvals, and shift closeouts</td>
+                            <td>Described on About Us Page</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Restaurant Owner</th>
+                            <td>Proprietors &amp; Franchise Investors</td>
+                            <td>Executive profitability analytics, multi-branch comparisons, and mobile BI</td>
+                            <td>Described on About Us Page</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">System Administrator</th>
+                            <td>IT Managers &amp; Operations Leads</td>
+                            <td>Role permissions, terminal hardware pairing, tax setup, and audit security</td>
+                            <td>Described on About Us Page</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row" colspan="3">Total Connected Roles Managed Under BistroFlow</th>
+                            <td>8 Integrated Systems</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
         </section>
 
         <section>
             <h2>Our Core Engineering Principles</h2>
             <p>Every feature inside BistroFlow is developed following four foundational pillars:</p>
-            <ol>
+            <ol class="step-list">
                 <li><strong>Zero Training Curve:</strong> Intuitive touch controls designed so new seasonal waitstaff and cashiers can begin taking orders in under 15 minutes.</li>
                 <li><strong>Local Network Offline Mode:</strong> If internet connectivity drops, local registers and kitchen screens continue operating without interruptions.</li>
                 <li><strong>Instant Data Synchronization:</strong> Order modifications made at a table sync immediately with the kitchen line within milliseconds.</li>
@@ -200,7 +219,7 @@
                         </select>
                     </p>
                     <p>
-                        <label for="about-questions">Your Questions or Requirements:</label><br>
+                        <label for="about-questions">Your Questions or Requirements:</label>
                         <textarea id="about-questions" name="inquiry_questions" rows="4" cols="45" placeholder="Tell us how we can help your restaurant..."></textarea>
                     </p>
                 </fieldset>

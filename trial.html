@@ -4,32 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BistroFlow - 3-Day Free Trial Registration &amp; Sign In</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <img src="images/restaurant-logo.png" alt="BistroFlow restaurant software brand logo" width="100" height="100">
-        <h1>BistroFlow - 3-Day Free Trial &amp; Member Sign In</h1>
-        <p>Unlock 72 hours of full access to our restaurant POS, table management, and financial reporting platform.</p>
-        <nav>
-            <ul>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="brand">BistroFlow</a>
+            <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
-                <li><a href="trial.html">Free Trial &amp; Inquiries</a></li>
+                <li><a href="trial.html" class="active">Free Trial &amp; Inquiries</a></li>
             </ul>
-        </nav>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <img src="images/restaurant-logo.png" alt="BistroFlow restaurant software brand logo" width="100" height="100">
+        <div>
+            <h1>BistroFlow - 3-Day Free Trial &amp; Member Sign In</h1>
+            <p>Unlock 72 hours of full access to our restaurant POS, table management, and financial reporting platform.</p>
+        </div>
     </header>
 
     <main>
         <section>
             <h2>Included in Your 3-Day Free Trial</h2>
             <p>Get instant access to our complete restaurant software suite with no credit card required:</p>
-            <ul>
-                <li>Unlimited cloud-based POS cashier terminals on tablets, desktops, or phones</li>
-                <li>Live real-time daily sales analytics and category revenue breakdown</li>
-                <li>Kitchen Display System (KDS) for kitchen line order tracking</li>
-                <li>Ingredient inventory deduction and automated low-stock warnings</li>
-                <li>Dedicated technical onboarding assistance via email and phone support</li>
+            <ul class="card-grid">
+                <li class="sub-card">
+                    <h3>Cloud POS Terminals</h3>
+                    <p>Unlimited cloud-based POS cashier terminals on tablets, desktops, or phones.</p>
+                </li>
+                <li class="sub-card">
+                    <h3>Live Sales Analytics</h3>
+                    <p>Real-time daily sales analytics and category revenue breakdown.</p>
+                </li>
+                <li class="sub-card">
+                    <h3>Kitchen Display System</h3>
+                    <p>Paperless Kitchen Display System (KDS) for kitchen line order tracking.</p>
+                </li>
+                <li class="sub-card">
+                    <h3>Inventory Tracking</h3>
+                    <p>Ingredient inventory deduction and automated low-stock warnings.</p>
+                </li>
+                <li class="sub-card">
+                    <h3>Onboarding Support</h3>
+                    <p>Dedicated technical onboarding assistance via email and phone support.</p>
+                </li>
             </ul>
         </section>
 
@@ -124,57 +146,59 @@
         <section>
             <h2>Plan &amp; Feature Comparison</h2>
             <p>Review the features included in the 3-day trial compared to our long-term commercial subscriptions:</p>
-            <table border="1">
-                <caption>Feature matrix across BistroFlow service tiers</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Feature Description</th>
-                        <th scope="col">3-Day Free Trial</th>
-                        <th scope="col">Standard Plan</th>
-                        <th scope="col">Enterprise Plan</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Monthly Fee ($)</th>
-                        <td>0.00 (No Card Needed)</td>
-                        <td>49.00 / month</td>
-                        <td>129.00 / month</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Simultaneous POS Registers</th>
-                        <td>2 Terminals</td>
-                        <td>4 Terminals</td>
-                        <td>Unlimited Terminals</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Daily Sales &amp; Revenue Reports</th>
-                        <td>Full Access</td>
-                        <td>Full Access</td>
-                        <td>Full Access + AI Predictions</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Inventory &amp; Ingredient Tracking</th>
-                        <td>Basic Tracking</td>
-                        <td>Automated Deduction</td>
-                        <td>Multi-Location Warehouse</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Customer Technical Support</th>
-                        <td>Standard Email</td>
-                        <td>Email &amp; Phone (Mon-Fri)</td>
-                        <td>24/7 Priority Support</td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr>
-                        <th scope="row">Contract Obligation</th>
-                        <td>None (Expires after 3 days)</td>
-                        <td>Month-to-month</td>
-                        <td>Annual contract</td>
-                    </tr>
-                </tfoot>
-            </table>
+            <div class="table-wrap">
+                <table>
+                    <caption>Feature matrix across BistroFlow service tiers</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Feature Description</th>
+                            <th scope="col">3-Day Free Trial</th>
+                            <th scope="col">Standard Plan</th>
+                            <th scope="col">Enterprise Plan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Monthly Fee ($)</th>
+                            <td>0.00 (No Card Needed)</td>
+                            <td>49.00 / month</td>
+                            <td>129.00 / month</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Simultaneous POS Registers</th>
+                            <td>2 Terminals</td>
+                            <td>4 Terminals</td>
+                            <td>Unlimited Terminals</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Daily Sales &amp; Revenue Reports</th>
+                            <td>Full Access</td>
+                            <td>Full Access</td>
+                            <td>Full Access + AI Predictions</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Inventory &amp; Ingredient Tracking</th>
+                            <td>Basic Tracking</td>
+                            <td>Automated Deduction</td>
+                            <td>Multi-Location Warehouse</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Customer Technical Support</th>
+                            <td>Standard Email</td>
+                            <td>Email &amp; Phone (Mon-Fri)</td>
+                            <td>24/7 Priority Support</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row">Contract Obligation</th>
+                            <td>None (Expires after 3 days)</td>
+                            <td>Month-to-month</td>
+                            <td>Annual contract</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
         </section>
     </main>
 

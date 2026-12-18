@@ -4,20 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BistroFlow - Cashier Terminal &amp; Order Billing System</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <img src="images/restaurant-logo.png" alt="BistroFlow restaurant software brand logo" width="100" height="100">
-        <h1>BistroFlow - Cashier Terminal &amp; Order Billing System</h1>
-        <p>Interactive demonstration of the front-of-house cashier terminal for ringing up orders, calculating taxes, and closing guest checks.</p>
-        <nav>
-            <ul>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="brand">BistroFlow</a>
+            <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="trial.html">Free Trial &amp; Inquiries</a></li>
             </ul>
-        </nav>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <img src="images/restaurant-logo.png" alt="BistroFlow restaurant software brand logo" width="100" height="100">
+        <div>
+            <h1>BistroFlow - Cashier Terminal &amp; Order Billing System</h1>
+            <p>Interactive demonstration of the front-of-house cashier terminal for ringing up orders, calculating taxes, and closing guest checks.</p>
+        </div>
     </header>
 
     <main>
@@ -25,74 +32,76 @@
             <h2>POS Register Terminal Workstation</h2>
             <p>The cashier terminal is the final operational hub for dining room guest settlement and takeout counter sales. Cashiers can access active dining tickets opened by servers or input quick takeout orders directly on this touchscreen station:</p>
             <p>
-                <img src="images/pos-system.png" alt="Illustration of a modern restaurant POS touchscreen billing terminal and cash register" width="600" height="300">
+                <img class="content-img" src="images/pos-system.png" alt="Illustration of a modern restaurant POS touchscreen billing terminal and cash register" width="600" height="300">
             </p>
         </section>
 
         <section>
             <h2>Current Ticket Calculation: Table 04 (Dine-In)</h2>
             <p>The table below shows an active dining ticket received from the dining room floor, itemized with unit costs, subtotal, local tax, and gratuity:</p>
-            <table border="1">
-                <caption>Itemized food and beverage bill for Table 04</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Item Description</th>
-                        <th scope="col">Quantity</th>
-                        <th scope="col">Unit Price ($)</th>
-                        <th scope="col">Line Total ($)</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Garlic Herb Breadsticks</th>
-                        <td>2</td>
-                        <td>6.50</td>
-                        <td>13.00</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Wood-Fired Margherita Pizza</th>
-                        <td>1</td>
-                        <td>16.00</td>
-                        <td>16.00</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Grilled Atlantic Salmon with Asparagus</th>
-                        <td>1</td>
-                        <td>24.50</td>
-                        <td>24.50</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">San Pellegrino Sparkling Mineral Water (750ml)</th>
-                        <td>2</td>
-                        <td>4.50</td>
-                        <td>9.00</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Warm Molten Chocolate Lava Cake</th>
-                        <td>2</td>
-                        <td>9.00</td>
-                        <td>18.00</td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr>
-                        <th scope="row" colspan="3">Subtotal</th>
-                        <td>80.50</td>
-                    </tr>
-                    <tr>
-                        <th scope="row" colspan="3">State &amp; Municipal Sales Tax (8.0%)</th>
-                        <td>6.44</td>
-                    </tr>
-                    <tr>
-                        <th scope="row" colspan="3">Staff Gratuity Tip (15.0%)</th>
-                        <td>12.08</td>
-                    </tr>
-                    <tr>
-                        <th scope="row" colspan="3">Grand Total Due ($)</th>
-                        <td>99.02</td>
-                    </tr>
-                </tfoot>
-            </table>
+            <div class="table-wrap">
+                <table>
+                    <caption>Itemized food and beverage bill for Table 04</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Item Description</th>
+                            <th scope="col">Quantity</th>
+                            <th scope="col">Unit Price ($)</th>
+                            <th scope="col">Line Total ($)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Garlic Herb Breadsticks</th>
+                            <td>2</td>
+                            <td>6.50</td>
+                            <td>13.00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Wood-Fired Margherita Pizza</th>
+                            <td>1</td>
+                            <td>16.00</td>
+                            <td>16.00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Grilled Atlantic Salmon with Asparagus</th>
+                            <td>1</td>
+                            <td>24.50</td>
+                            <td>24.50</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">San Pellegrino Sparkling Mineral Water (750ml)</th>
+                            <td>2</td>
+                            <td>4.50</td>
+                            <td>9.00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Warm Molten Chocolate Lava Cake</th>
+                            <td>2</td>
+                            <td>9.00</td>
+                            <td>18.00</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row" colspan="3">Subtotal</th>
+                            <td>80.50</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" colspan="3">State &amp; Municipal Sales Tax (8.0%)</th>
+                            <td>6.44</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" colspan="3">Staff Gratuity Tip (15.0%)</th>
+                            <td>12.08</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" colspan="3">Grand Total Due ($)</th>
+                            <td>99.02</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
         </section>
 
         <section>
@@ -129,7 +138,7 @@
                 <fieldset>
                     <legend>Payment Information</legend>
                     <p>
-                        Payment Method:
+                        <strong>Payment Method:</strong><br>
                         <input type="radio" id="pay-card" name="payment_method" value="credit_card" checked required>
                         <label for="pay-card">Credit / Debit Card</label>
 
@@ -152,7 +161,7 @@
                         <input type="text" id="promo-code" name="promo_code" placeholder="Optional discount code">
                     </p>
                     <p>
-                        <label for="order-notes">Special Kitchen or Billing Notes:</label><br>
+                        <label for="order-notes">Special Kitchen or Billing Notes:</label>
                         <textarea id="order-notes" name="order_notes" rows="4" cols="45" placeholder="Enter any customer requests or special notes here..."></textarea>
                     </p>
                 </fieldset>
@@ -166,13 +175,13 @@
         <section>
             <h2>Cashier Operational Guidelines</h2>
             <p>Follow these standard operating instructions before closing any register transaction:</p>
-            <ol>
+            <ol class="step-list">
                 <li>Always confirm that all ordered items have been delivered to the table.</li>
                 <li>Verify if the diner has any loyalty rewards or valid discount coupons.</li>
                 <li>Enter the customer email accurately to issue an electronic itemized receipt.</li>
                 <li>Collect cash or tap card on terminal, then click the Submit button to finalize the ticket.</li>
             </ol>
-            <p><a href="about.html">&laquo; Return to About Us &amp; Platform Capabilities</a></p>
+            <p><a class="btn" href="about.html">&laquo; Return to About Us &amp; Platform Capabilities</a></p>
         </section>
     </main>
 

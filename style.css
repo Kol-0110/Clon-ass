@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f1ea;
+    color: #334155;
+    line-height: 1.6;
+}
+
+/* Sticky Nav */
+nav {
+    position: sticky;
+    top: 0;
+    background: #264653;
+    padding: 12px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.nav-container,
+.sub-nav-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.brand {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+.nav-links,
+.sub-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nav-links a,
+.sub-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+.nav-links a:hover,
+.nav-links a.active,
+.sub-nav a:hover {
+    background: #2a9d8f;
+}
+
+.sub-nav {
+    background: #1e3843;
+    margin-top: 8px;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.sub-nav-label {
+    color: #b7d3d8;
+    font-size: 0.9rem;
+    margin-right: 8px;
+}
+
+/* Cards (Padding, Margin, Box Shadow) */
+.page-header,
+main>section {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.page-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.media-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.media-text {
+    flex: 1;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+.sub-card {
+    background: #f9f7f2;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.sub-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* Basic Buttons, Tables & Footer */
+.btn,
+input[type="submit"] {
+    display: inline-block;
+    background: #2a9d8f;
+    color: #ffffff;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover,
+input[type="submit"]:hover {
+    background: #21867a;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+thead th {
+    background: #264653;
+    color: #ffffff;
+}
+
+footer {
+    background: #264653;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: #8ee0d5;
+}
